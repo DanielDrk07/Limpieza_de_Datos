@@ -1,0 +1,1001 @@
+ID,Edad,Genero,Ingreso_Mensual,Nivel_Educativo,Estado_Civil,Numero_Hijos,Ciudad,Fecha_Registro,Puntaje_Satisfaccion
+1,69,N/A,2070,N/A,N/A,4,Medellín,2020-03-08,4
+2,32,Masculino,2053,N/A,Divorciado,4,Cali,2020-02-19,2
+3,78,No especifica,525,Secundaria,N/A,0,N/A,2021-12-09,3
+4,38,Masculino,1539,Doctorado,N/A,4,Medellín,2023-03-09,1
+5,41,Masculino,1439,Secundaria,Casado,5,Medellín,2019-12-09,4
+6,20,Femenino,2500,Primaria,N/A,5,Medellín,2021-01-08,3
+7,39,Femenino,2563,N/A,Soltero,5,Bogotá,2018-01-22,2
+8,70,Masculino,1326,Secundaria,Casado,5,Barranquilla,2022-02-09,3
+9,19,Masculino,2483,Secundaria,N/A,4,N/A,2020-04-22,3
+10,47,Masculino,1553,Maestría,Divorciado,4,Barranquilla,2022-10-27,1
+11,55,Femenino,1161,Maestría,Divorciado,4,Medellín,2021-01-21,3
+12,19,Masculino,2140,N/A,N/A,5,Barranquilla,2018-07-11,4
+13,49,Masculino,2252,Primaria,N/A,0,Medellín,2020-10-15,3
+14,77,N/A,1644,N/A,Casado,2,Bogotá,2021-01-31,4
+15,38,Femenino,1586,Universitario,N/A,1,Cali,2019-01-31,3
+16,50,Masculino,1784,Universitario,Viudo,5,Medellín,2020-10-15,2
+17,75,No especifica,2240,N/A,N/A,4,Medellín,2019-07-21,2
+18,39,N/A,1011,Universitario,N/A,2,Cali,2018-08-19,2
+19,66,Masculino,1586,Maestría,Viudo,4,N/A,2020-05-23,4
+20,76,Femenino,1397,N/A,N/A,4,Bogotá,2018-08-28,1
+21,59,Femenino,2490,Universitario,Casado,4,Barranquilla,2018-03-31,4
+22,77,No especifica,1990,Primaria,Viudo,4,Medellín,2019-04-02,1
+23,32,N/A,1829,N/A,N/A,4,N/A,2018-12-20,2
+24,79,Femenino,625,Universitario,Soltero,5,Medellín,2020-10-01,3
+25,79,Femenino,1406,N/A,Viudo,4,Bogotá,2021-09-18,2
+26,64,Masculino,1564,Doctorado,N/A,4,N/A,2019-03-15,2
+27,79,N/A,379,Primaria,Casado,4,Bogotá,2021-10-30,4
+28,68,Masculino,1090,Universitario,Casado,4,Cali,2018-12-11,3
+29,72,Femenino,1293,Secundaria,N/A,0,Barranquilla,2019-10-19,4
+30,49,Femenino,1909,N/A,Viudo,1,N/A,2023-12-18,1
+31,20,Masculino,1566,Primaria,N/A,4,Bogotá,2023-12-29,1
+32,68,Masculino,1954,N/A,N/A,4,Cali,2021-01-21,1
+33,24,Femenino,2032,N/A,N/A,3,Bogotá,2019-09-18,3
+34,38,Masculino,1459,N/A,N/A,4,Cali,2018-10-11,4
+35,56,Femenino,1894,N/A,N/A,4,N/A,2023-06-03,3
+36,35,N/A,1728,Primaria,N/A,4,N/A,2022-08-06,1
+37,21,Femenino,2208,N/A,N/A,3,N/A,2018-08-11,1
+38,77,Masculino,1349,Universitario,N/A,4,Cali,2020-01-14,4
+39,31,N/A,1644,N/A,Casado,4,N/A,2019-04-08,2
+40,26,N/A,1990,Primaria,Casado,4,Cali,2022-04-18,4
+41,70,N/A,1052,Primaria,Divorciado,4,N/A,2022-09-02,2
+42,19,Masculino,789,Maestría,N/A,4,N/A,2021-03-09,1
+43,77,Masculino,1594,Maestría,N/A,1,Medellín,2022-10-03,4
+44,61,N/A,1466,N/A,N/A,4,Cali,2020-11-12,2
+45,25,N/A,1913,N/A,Soltero,3,Medellín,2019-10-27,2
+46,64,N/A,1154,N/A,N/A,4,Cali,2021-09-18,2
+47,52,No especifica,1496,Doctorado,Casado,4,N/A,2020-10-11,2
+48,53,Masculino,1141,Doctorado,Viudo,4,Medellín,2023-11-03,3
+49,67,Masculino,2223,Secundaria,Viudo,4,Medellín,2020-11-20,2
+50,21,Femenino,433,Doctorado,N/A,0,Bogotá,2022-10-31,4
+51,19,Masculino,1436,Maestría,Soltero,4,N/A,2023-03-29,3
+52,23,Masculino,1391,Universitario,N/A,1,Barranquilla,2018-12-29,1
+53,71,Femenino,809,Doctorado,Casado,1,Bogotá,2021-11-13,3
+54,21,Femenino,1415,N/A,Soltero,0,Bogotá,2019-10-30,2
+55,71,Masculino,1466,N/A,N/A,4,Cali,2023-02-24,1
+56,49,Masculino,1116,Primaria,Casado,1,Bogotá,2021-10-26,3
+57,35,Masculino,282,Universitario,N/A,3,Cali,2018-04-09,4
+58,61,Masculino,1410,Universitario,Viudo,2,Bogotá,2023-09-26,3
+59,51,N/A,1330,N/A,Casado,2,N/A,2019-02-26,1
+60,79,No especifica,2406,Primaria,N/A,1,N/A,2022-02-12,2
+61,31,Masculino,1848,Maestría,Casado,5,N/A,2018-03-03,1
+62,65,N/A,1236,Universitario,Divorciado,1,N/A,2021-02-06,2
+63,32,Masculino,1864,Secundaria,Casado,4,Medellín,2022-08-30,2
+64,79,N/A,1976,N/A,Divorciado,4,N/A,2019-08-21,3
+65,57,Masculino,2681,Universitario,Casado,4,Barranquilla,2019-01-27,2
+66,70,Masculino,1338,N/A,Divorciado,4,N/A,2020-12-11,2
+67,41,No especifica,2726,Primaria,Casado,4,Bogotá,2021-08-05,4
+68,43,Masculino,1764,Doctorado,Viudo,3,Medellín,2023-07-23,3
+69,77,Femenino,1846,Universitario,N/A,0,Barranquilla,2020-03-20,2
+70,58,Femenino,1959,N/A,N/A,1,Bogotá,2021-11-06,2
+71,46,N/A,1294,Doctorado,Divorciado,4,Bogotá,2021-03-05,4
+72,32,N/A,1926,Secundaria,Casado,4,Bogotá,2022-03-12,3
+73,62,Femenino,1553,Doctorado,Divorciado,3,Medellín,2021-10-17,2
+74,49,N/A,1694,N/A,Viudo,0,Bogotá,2020-05-30,4
+75,26,N/A,958,Maestría,Divorciado,4,Medellín,2022-05-19,1
+76,18,No especifica,1492,Universitario,Casado,4,N/A,2018-09-11,1
+77,25,Masculino,1980,Universitario,N/A,3,Bogotá,2023-08-30,2
+78,49,No especifica,879,Universitario,Casado,4,Barranquilla,2021-03-14,2
+79,28,Masculino,1382,Doctorado,N/A,2,Bogotá,2021-05-16,2
+80,25,Femenino,2816,Primaria,N/A,1,Cali,2018-06-15,1
+81,52,No especifica,1850,Universitario,N/A,4,N/A,2022-04-23,4
+82,52,Masculino,1356,Universitario,Soltero,2,Bogotá,2019-09-09,2
+83,50,No especifica,1542,Primaria,Viudo,4,Cali,2022-06-14,2
+84,22,N/A,1575,N/A,N/A,4,Medellín,2019-05-18,4
+85,58,Masculino,1929,Universitario,Soltero,5,Medellín,2020-07-01,4
+86,45,N/A,1556,N/A,Viudo,0,Bogotá,2023-10-28,1
+87,24,Femenino,1533,Universitario,N/A,4,Medellín,2019-08-08,4
+88,29,No especifica,964,Universitario,Divorciado,1,Medellín,2023-05-13,3
+89,51,Femenino,1864,N/A,N/A,4,N/A,2019-01-31,1
+90,50,Femenino,2509,N/A,Casado,4,Bogotá,2022-06-20,3
+91,65,No especifica,1257,Primaria,Soltero,4,N/A,2023-02-24,2
+92,40,Masculino,1482,Secundaria,Divorciado,1,Bogotá,2019-02-06,2
+93,79,Femenino,1024,N/A,Casado,4,Medellín,2020-09-01,3
+94,54,No especifica,2626,Primaria,Viudo,4,N/A,2018-08-12,1
+95,61,Masculino,1879,N/A,N/A,4,Bogotá,2019-06-02,3
+96,52,N/A,1388,N/A,Casado,5,Bogotá,2018-08-24,4
+97,49,Masculino,556,Secundaria,Divorciado,2,Medellín,2018-04-26,3
+98,64,Femenino,1641,Universitario,Soltero,2,Medellín,2018-08-14,3
+99,20,Masculino,1615,Doctorado,Soltero,4,Bogotá,2018-07-01,3
+100,18,Masculino,887,N/A,N/A,4,Medellín,2021-09-03,1
+101,22,N/A,1348,N/A,N/A,4,Medellín,2018-07-29,2
+102,31,No especifica,1908,N/A,Casado,4,Medellín,2021-11-16,2
+103,44,No especifica,1745,N/A,N/A,1,Medellín,2023-11-14,3
+104,26,No especifica,1743,N/A,Divorciado,1,Medellín,2020-06-12,1
+105,32,N/A,1762,Secundaria,N/A,4,N/A,2023-02-25,4
+106,59,Masculino,1779,Universitario,Casado,5,Medellín,2021-01-14,2
+107,68,Femenino,2016,N/A,Viudo,1,Cali,2023-07-20,3
+108,49,Femenino,1668,Doctorado,N/A,4,Bogotá,2019-01-29,3
+109,69,N/A,2150,N/A,Viudo,4,N/A,2020-04-23,2
+110,21,Femenino,1610,Universitario,Divorciado,4,Barranquilla,2022-03-05,1
+111,40,Masculino,1236,N/A,Casado,4,Medellín,2019-08-27,2
+112,32,Femenino,1464,Universitario,Soltero,4,Bogotá,2019-08-05,3
+113,60,No especifica,1663,Universitario,N/A,4,N/A,2023-08-05,4
+114,46,Masculino,9999999,N/A,N/A,4,Medellín,2023-04-24,3
+115,53,Femenino,937,Maestría,N/A,4,Bogotá,2018-05-13,3
+116,30,No especifica,1926,Universitario,N/A,4,Medellín,2020-09-02,2
+117,49,Femenino,1897,Primaria,Divorciado,4,Medellín,2022-12-19,4
+118,76,Masculino,1873,Universitario,Casado,4,Medellín,2022-03-24,4
+119,45,No especifica,600,N/A,Casado,3,Medellín,2021-09-19,2
+120,49,Femenino,347,Maestría,Viudo,4,Medellín,2018-02-08,1
+121,59,Masculino,1526,Secundaria,Soltero,4,Medellín,2021-08-09,1
+122,62,Masculino,2024,N/A,Casado,1,Medellín,2018-06-11,4
+123,79,N/A,1066,Secundaria,N/A,4,N/A,2023-03-25,1
+124,74,N/A,2080,Universitario,Casado,4,Barranquilla,2021-02-01,1
+125,23,N/A,1045,N/A,N/A,4,Cali,2022-07-17,2
+126,45,N/A,1772,Universitario,Casado,4,Medellín,2023-05-18,2
+127,45,No especifica,916,N/A,N/A,2,Medellín,2020-11-23,1
+128,61,Femenino,1070,N/A,Casado,3,Cali,2020-08-24,1
+129,47,Masculino,1154,Primaria,Soltero,4,N/A,2020-06-08,4
+130,79,Masculino,1724,Doctorado,N/A,5,N/A,2023-12-01,2
+131,79,Masculino,1786,N/A,Soltero,0,N/A,2023-09-02,3
+132,18,Masculino,2291,Secundaria,Casado,3,N/A,2022-07-25,1
+133,44,N/A,985,Universitario,N/A,4,Medellín,2021-12-12,3
+134,79,Femenino,2756,Maestría,Divorciado,4,Bogotá,2020-12-03,1
+135,20,Femenino,942,N/A,Casado,4,Bogotá,2018-05-08,1
+136,44,Femenino,1062,Universitario,N/A,4,Bogotá,2018-06-07,4
+137,26,Masculino,1239,Primaria,Divorciado,0,Bogotá,2020-04-06,4
+138,79,N/A,1648,Universitario,Casado,4,Medellín,2023-03-06,4
+139,54,Masculino,1850,Doctorado,Casado,4,Bogotá,2019-05-27,1
+140,68,Masculino,1565,Maestría,Viudo,4,N/A,2023-09-24,1
+141,61,N/A,2711,Primaria,Divorciado,3,Cali,2019-03-19,3
+142,41,Masculino,1503,Universitario,Divorciado,4,Bogotá,2022-09-23,4
+143,76,N/A,721,Doctorado,Casado,4,N/A,2023-06-30,4
+144,49,N/A,1241,Universitario,N/A,4,Barranquilla,2022-08-23,2
+145,69,Femenino,2153,N/A,Casado,4,Medellín,2018-09-24,2
+146,79,Masculino,1238,Maestría,Divorciado,4,Bogotá,2020-04-17,1
+147,75,Masculino,2130,N/A,Casado,4,Bogotá,2019-05-04,2
+148,69,Femenino,1801,N/A,N/A,0,Medellín,2019-12-03,2
+149,29,No especifica,2205,Maestría,N/A,4,Cali,2019-11-18,2
+150,56,N/A,2418,Doctorado,Casado,4,Medellín,2020-09-22,1
+151,19,N/A,1329,Primaria,N/A,5,Medellín,2018-12-23,4
+152,20,Femenino,1884,N/A,N/A,3,Cali,2020-05-21,4
+153,73,N/A,537,Universitario,Casado,5,Medellín,2023-05-28,4
+154,76,No especifica,2169,Secundaria,Divorciado,4,Cali,2019-07-06,1
+155,19,Femenino,1631,Maestría,N/A,2,N/A,2022-12-16,3
+156,19,Femenino,2163,Universitario,Divorciado,4,Medellín,2018-11-19,2
+157,71,N/A,1779,Doctorado,Viudo,1,N/A,2018-03-24,3
+158,18,Femenino,1868,N/A,N/A,1,Cali,2018-09-19,1
+159,36,Femenino,1484,N/A,N/A,4,Medellín,2020-02-23,3
+160,19,Masculino,1443,Universitario,Casado,4,N/A,2021-05-08,3
+161,70,Masculino,1492,N/A,Divorciado,4,N/A,2020-07-02,4
+162,61,Femenino,1202,Secundaria,N/A,4,N/A,2020-08-01,1
+163,49,N/A,1894,N/A,Soltero,5,Bogotá,2021-08-11,2
+164,49,N/A,1083,Universitario,N/A,3,Cali,2022-03-16,4
+165,72,Masculino,1319,Primaria,Soltero,4,Cali,2019-11-20,2
+166,73,Masculino,1705,N/A,N/A,0,Medellín,2022-11-08,4
+167,34,N/A,1154,N/A,N/A,4,N/A,2020-04-18,3
+168,55,Femenino,1389,Maestría,N/A,4,Bogotá,2020-05-27,3
+169,41,Masculino,1297,Maestría,N/A,4,Barranquilla,2018-02-18,1
+170,28,Masculino,1565,N/A,Casado,4,Barranquilla,2018-10-20,2
+171,33,Femenino,1553,Maestría,Viudo,4,Bogotá,2022-07-10,1
+172,76,No especifica,1577,N/A,Divorciado,2,Cali,2019-06-20,1
+173,20,Masculino,1069,Doctorado,Divorciado,4,Cali,2018-11-07,4
+174,37,N/A,1732,Maestría,Divorciado,4,Bogotá,2019-06-21,1
+175,76,Masculino,1744,N/A,Casado,5,Medellín,2023-04-11,3
+176,53,Femenino,592,Secundaria,N/A,4,Barranquilla,2018-08-22,4
+177,36,Masculino,1338,Primaria,N/A,2,Bogotá,2021-05-17,4
+178,36,Masculino,1206,N/A,N/A,5,Bogotá,2023-11-12,2
+179,37,Femenino,1362,Universitario,Divorciado,2,Cali,2020-08-24,3
+180,69,Femenino,2339,N/A,Soltero,4,Barranquilla,2020-06-08,3
+181,50,Masculino,1518,N/A,Divorciado,5,N/A,2023-08-21,3
+182,57,N/A,2495,Doctorado,N/A,3,Bogotá,2018-02-04,2
+183,56,Masculino,714,N/A,Casado,1,Medellín,2019-03-23,1
+184,18,Masculino,2086,N/A,N/A,4,Barranquilla,2022-10-30,4
+185,28,Femenino,572,Maestría,Viudo,3,Bogotá,2022-04-08,2
+186,74,N/A,1244,N/A,N/A,4,Bogotá,2019-08-18,1
+187,67,N/A,1061,Secundaria,Soltero,4,Medellín,2023-07-19,4
+188,40,N/A,723,N/A,Divorciado,1,Bogotá,2018-12-10,3
+189,48,Femenino,1868,Universitario,Divorciado,3,Bogotá,2021-01-08,4
+190,59,Masculino,1586,N/A,Casado,4,N/A,2021-11-20,2
+191,24,Femenino,1389,Primaria,N/A,2,N/A,2021-08-06,4
+192,33,N/A,1267,N/A,Soltero,4,N/A,2022-01-18,4
+193,77,N/A,1893,Doctorado,Casado,4,Cali,2021-02-25,1
+194,19,Masculino,849,N/A,N/A,1,Medellín,2023-04-06,3
+195,18,N/A,1163,Maestría,Viudo,2,Barranquilla,2021-10-14,3
+196,65,Masculino,2042,Primaria,N/A,4,Cali,2023-10-24,1
+197,29,N/A,1415,Primaria,Soltero,4,N/A,2022-04-19,2
+198,54,Femenino,1265,N/A,Divorciado,1,Medellín,2023-03-10,4
+199,49,N/A,1965,Doctorado,N/A,4,Medellín,2023-02-10,1
+200,26,N/A,1566,Maestría,Soltero,3,Bogotá,2018-01-29,3
+201,36,N/A,2140,Primaria,Divorciado,4,Cali,2019-12-07,3
+202,65,Masculino,2080,Doctorado,N/A,1,N/A,2020-10-17,3
+203,20,Femenino,952,Doctorado,N/A,4,Medellín,2023-08-26,2
+204,37,N/A,1297,Universitario,N/A,3,N/A,2021-12-17,3
+205,41,Femenino,2215,N/A,N/A,4,Barranquilla,2022-07-18,4
+206,71,N/A,1727,Primaria,Divorciado,1,N/A,2020-08-24,1
+207,50,Masculino,1651,Primaria,Viudo,4,Medellín,2019-07-27,2
+208,41,Femenino,2414,Doctorado,N/A,0,Bogotá,2022-05-26,2
+209,53,Femenino,1364,Primaria,Casado,4,Cali,2019-09-07,3
+210,55,Masculino,2182,Doctorado,Divorciado,4,N/A,2018-11-22,3
+211,42,Masculino,952,Primaria,Viudo,0,Medellín,2018-12-25,3
+212,35,Masculino,9999999,Doctorado,Casado,4,Bogotá,2022-12-16,4
+213,49,Femenino,1562,Universitario,N/A,2,N/A,2022-09-18,4
+214,71,N/A,1694,N/A,N/A,4,N/A,2021-09-11,1
+215,52,Masculino,1062,Doctorado,N/A,5,N/A,2018-06-14,3
+216,78,Masculino,1560,Primaria,N/A,4,Cali,2022-05-16,2
+217,58,N/A,592,Maestría,N/A,4,Medellín,2022-06-16,2
+218,50,N/A,2026,N/A,N/A,0,N/A,2021-03-22,4
+219,50,Femenino,1389,Universitario,Soltero,5,N/A,2021-02-24,4
+220,31,N/A,1397,Doctorado,Viudo,4,Medellín,2018-07-12,2
+221,38,Masculino,1687,Maestría,N/A,5,Medellín,2018-04-02,4
+222,65,Femenino,1727,Doctorado,Viudo,3,N/A,2018-05-19,1
+223,37,N/A,2435,Primaria,N/A,0,Cali,2019-04-26,2
+224,25,Masculino,1238,N/A,Casado,4,N/A,2021-09-18,1
+225,24,N/A,1436,N/A,Casado,3,Medellín,2018-12-06,2
+226,34,Masculino,2101,Secundaria,Casado,4,Bogotá,2020-12-11,3
+227,50,N/A,2111,Maestría,Casado,4,Cali,2020-03-09,2
+228,65,N/A,836,Universitario,Casado,1,Medellín,2019-04-20,4
+229,76,Masculino,1418,Doctorado,N/A,0,Medellín,2022-01-02,2
+230,39,Femenino,1676,Doctorado,N/A,4,N/A,2019-08-28,2
+231,47,Femenino,1694,Secundaria,Casado,4,Bogotá,2020-03-31,2
+232,55,No especifica,1784,Secundaria,Divorciado,4,N/A,2019-08-21,4
+233,68,Masculino,1344,Universitario,N/A,4,Bogotá,2022-03-13,4
+234,71,N/A,1745,Primaria,Casado,2,Bogotá,2019-05-29,2
+235,25,Masculino,1210,N/A,Viudo,1,Cali,2022-03-07,3
+236,44,No especifica,1873,N/A,N/A,4,Medellín,2023-02-21,3
+237,44,Masculino,2281,N/A,N/A,4,Medellín,2022-08-27,1
+238,38,No especifica,1933,Universitario,N/A,0,Medellín,2020-10-26,2
+239,47,Femenino,939,Universitario,Divorciado,4,Bogotá,2019-05-15,3
+240,45,Femenino,1119,Primaria,Casado,4,Medellín,2022-08-12,2
+241,49,Femenino,1914,Universitario,N/A,3,N/A,2019-12-18,1
+242,78,No especifica,1068,Universitario,N/A,3,Bogotá,2021-02-15,3
+243,65,Femenino,1380,Universitario,Soltero,2,Bogotá,2022-02-17,1
+244,36,Masculino,1897,Universitario,Casado,5,Bogotá,2019-10-28,4
+245,21,N/A,1531,Universitario,N/A,0,Bogotá,2020-12-15,3
+246,52,Masculino,1886,N/A,N/A,5,Cali,2018-08-16,3
+247,49,N/A,1684,N/A,N/A,1,Medellín,2018-05-29,3
+248,66,Femenino,2291,Primaria,N/A,4,Cali,2020-12-05,2
+249,34,N/A,1703,N/A,N/A,1,Medellín,2021-03-13,3
+250,61,Masculino,982,Secundaria,N/A,4,N/A,2019-09-24,1
+251,47,Femenino,1193,Primaria,Casado,0,N/A,2021-09-25,1
+252,63,Masculino,2586,Universitario,Viudo,4,Barranquilla,2019-02-17,4
+253,23,No especifica,1020,Universitario,Soltero,4,Barranquilla,2022-10-22,1
+254,54,N/A,1271,Doctorado,N/A,4,Barranquilla,2019-06-04,1
+255,41,Femenino,1255,Maestría,Soltero,3,Bogotá,2021-09-29,1
+256,63,Masculino,662,Universitario,Casado,4,Bogotá,2021-01-07,1
+257,70,Femenino,1236,N/A,Casado,4,N/A,2019-08-21,4
+258,77,Femenino,2048,Universitario,N/A,5,Cali,2022-07-18,3
+259,49,Femenino,2074,Secundaria,Viudo,4,N/A,2022-08-13,3
+260,49,Femenino,21137,Universitario,Casado,3,Medellín,2023-12-01,4
+261,50,Femenino,1732,Doctorado,Soltero,4,Barranquilla,2023-12-29,3
+262,35,Femenino,1119,N/A,N/A,4,Cali,2023-04-09,1
+263,42,Masculino,897,N/A,Casado,4,Barranquilla,2019-12-31,1
+264,71,Femenino,952,N/A,Casado,0,N/A,2019-08-12,3
+265,75,Masculino,1426,N/A,Casado,1,Barranquilla,2019-01-12,2
+266,63,Femenino,1410,Secundaria,N/A,4,Medellín,2021-11-08,3
+267,41,Masculino,1088,N/A,N/A,2,N/A,2023-02-13,4
+268,49,Femenino,1161,N/A,N/A,1,Medellín,2020-01-21,4
+269,64,N/A,1417,N/A,N/A,3,Medellín,2019-09-19,3
+270,40,Femenino,396,Universitario,N/A,3,N/A,2022-06-18,2
+271,49,Femenino,2053,N/A,N/A,3,Medellín,2020-09-21,3
+272,44,Femenino,1727,N/A,Soltero,3,Bogotá,2022-05-03,3
+273,19,Masculino,1446,Universitario,Casado,2,Bogotá,2019-12-04,3
+274,34,Femenino,1820,Doctorado,Casado,4,Bogotá,2023-08-22,1
+275,50,No especifica,1034,Secundaria,N/A,4,Cali,2021-03-25,1
+276,26,Masculino,1724,Secundaria,Divorciado,4,Bogotá,2019-04-22,3
+277,60,Femenino,592,Maestría,Casado,3,Cali,2019-02-05,3
+278,65,Masculino,2165,Maestría,Casado,1,Cali,2018-02-26,1
+279,56,No especifica,2187,N/A,Soltero,1,Bogotá,2023-02-19,4
+280,59,Femenino,1786,Secundaria,N/A,4,Medellín,2019-03-24,4
+281,43,Femenino,1767,N/A,Casado,4,N/A,2018-07-22,3
+282,67,Femenino,1119,Maestría,Soltero,4,N/A,2022-07-15,3
+283,42,Masculino,1107,Doctorado,N/A,4,Bogotá,2020-01-08,2
+284,41,Masculino,2059,N/A,Casado,4,N/A,2018-07-21,3
+285,30,N/A,1188,Universitario,N/A,4,Medellín,2021-09-15,4
+286,77,No especifica,1615,N/A,Viudo,4,Medellín,2020-06-10,4
+287,24,No especifica,1418,Doctorado,N/A,4,Bogotá,2018-08-04,2
+288,74,Femenino,2435,Secundaria,N/A,4,Cali,2018-01-23,1
+289,53,Femenino,325,N/A,N/A,4,Barranquilla,2021-04-24,2
+290,62,Femenino,2063,N/A,Casado,5,Barranquilla,2020-01-19,3
+291,37,Femenino,1513,Maestría,Divorciado,2,N/A,2020-03-15,1
+292,49,Masculino,1141,Universitario,N/A,4,Cali,2018-05-14,1
+293,25,Masculino,1920,Doctorado,N/A,4,N/A,2018-11-17,4
+294,33,N/A,1138,N/A,Casado,0,Bogotá,2019-03-10,2
+295,31,Masculino,2440,Universitario,Casado,0,Medellín,2020-11-11,1
+296,32,Masculino,1006,Primaria,N/A,4,N/A,2020-05-22,2
+297,49,Femenino,1479,Universitario,Soltero,4,Bogotá,2023-09-30,4
+298,49,Femenino,1331,Universitario,Divorciado,4,Cali,2018-09-10,1
+299,49,Masculino,2257,Primaria,Soltero,0,Cali,2020-08-23,4
+300,68,N/A,1090,N/A,N/A,4,Medellín,2020-01-09,1
+301,42,Masculino,2101,Universitario,Casado,0,N/A,2021-02-03,2
+302,75,Masculino,1689,Maestría,N/A,4,Bogotá,2021-09-01,3
+303,49,Masculino,2639,Doctorado,Casado,4,Bogotá,2018-10-29,3
+304,79,Femenino,1541,N/A,Viudo,4,Medellín,2023-06-01,2
+305,39,Femenino,1835,Doctorado,N/A,3,Bogotá,2019-07-05,1
+306,75,Masculino,1894,Universitario,N/A,4,Barranquilla,2022-01-18,1
+307,75,Masculino,1228,Doctorado,Casado,5,Bogotá,2021-08-08,1
+308,66,N/A,1453,Primaria,Casado,2,Bogotá,2022-05-07,2
+309,69,N/A,433,Universitario,Casado,3,Bogotá,2022-12-28,2
+310,59,Femenino,428,Doctorado,Soltero,1,Barranquilla,2022-12-30,1
+311,32,N/A,1942,N/A,N/A,0,N/A,2021-03-10,4
+312,71,N/A,1052,Universitario,Soltero,4,Bogotá,2018-11-10,1
+313,77,Masculino,1799,N/A,N/A,0,Medellín,2018-07-03,3
+314,25,Masculino,1867,N/A,N/A,0,Barranquilla,2022-08-15,1
+315,70,N/A,2711,Primaria,Viudo,3,Medellín,2019-12-14,3
+316,77,Femenino,1072,Secundaria,N/A,4,Bogotá,2023-12-16,3
+317,22,Femenino,1575,Primaria,N/A,4,Medellín,2021-08-03,2
+318,23,No especifica,1540,N/A,Divorciado,5,Bogotá,2018-09-28,1
+319,64,Masculino,1046,N/A,Soltero,4,N/A,2022-11-30,2
+320,72,Masculino,1318,N/A,N/A,0,Medellín,2020-03-21,1
+321,57,N/A,1529,Universitario,N/A,4,Medellín,2018-07-17,3
+322,69,Masculino,1052,Maestría,Soltero,4,Bogotá,2020-12-15,3
+323,33,Femenino,1742,Universitario,N/A,4,Bogotá,2021-05-11,3
+324,30,N/A,1249,N/A,Casado,4,Cali,2022-07-03,3
+325,47,No especifica,2771,N/A,Soltero,4,Bogotá,2019-09-20,4
+326,36,Masculino,1328,Secundaria,Casado,3,Bogotá,2019-08-27,3
+327,34,Femenino,1879,N/A,Soltero,3,Cali,2021-03-07,1
+328,49,Femenino,1119,N/A,Divorciado,5,Bogotá,2021-12-16,2
+329,36,N/A,1590,N/A,Viudo,5,Bogotá,2020-12-16,2
+330,75,Femenino,1887,N/A,Casado,4,Cali,2022-05-05,1
+331,72,N/A,2681,N/A,N/A,4,Barranquilla,2023-10-20,2
+332,79,Femenino,2490,N/A,Casado,4,N/A,2020-06-29,4
+333,40,Femenino,1061,Universitario,Casado,4,Bogotá,2019-08-17,1
+334,26,Masculino,1418,Universitario,Casado,1,Bogotá,2021-10-27,2
+335,29,Masculino,1621,Secundaria,N/A,5,Cali,2019-08-23,4
+336,18,Femenino,2319,Universitario,N/A,4,Cali,2019-05-29,1
+337,75,N/A,2474,Maestría,Casado,2,Barranquilla,2023-03-11,2
+338,18,N/A,982,Maestría,Divorciado,0,Medellín,2023-11-02,4
+339,51,Masculino,1550,Doctorado,Casado,0,Bogotá,2020-12-02,1
+340,65,N/A,2555,N/A,Soltero,2,Medellín,2023-05-12,1
+341,18,Masculino,2400,N/A,Casado,4,Medellín,2020-03-20,2
+342,33,Femenino,2421,Primaria,N/A,4,N/A,2023-12-21,2
+343,78,Femenino,1852,Secundaria,Soltero,2,Bogotá,2020-12-24,3
+344,49,Femenino,1448,N/A,N/A,4,Bogotá,2018-10-17,3
+345,49,N/A,1153,Secundaria,Soltero,4,N/A,2020-02-08,4
+346,39,Masculino,1644,Doctorado,Soltero,2,Medellín,2019-04-16,4
+347,43,Femenino,1253,Primaria,N/A,4,Cali,2018-03-29,2
+348,33,N/A,1856,Universitario,Viudo,5,Barranquilla,2020-02-29,1
+349,68,N/A,1565,Secundaria,Viudo,4,Bogotá,2022-07-23,4
+350,74,Femenino,1069,Universitario,N/A,3,Barranquilla,2021-08-02,1
+351,46,Masculino,1264,Maestría,Casado,3,N/A,2020-05-14,4
+352,64,N/A,1618,Doctorado,Divorciado,1,Bogotá,2021-07-17,1
+353,79,N/A,1415,N/A,Divorciado,4,N/A,2018-01-24,4
+354,33,Masculino,1296,Universitario,Divorciado,4,N/A,2023-03-02,4
+355,65,N/A,1838,N/A,N/A,4,Medellín,2018-11-07,4
+356,56,Femenino,1246,Doctorado,Soltero,4,Bogotá,2022-01-24,4
+357,50,Femenino,2385,Secundaria,Viudo,5,N/A,2021-05-16,3
+358,40,Femenino,2214,N/A,Casado,2,N/A,2019-12-07,1
+359,27,Masculino,1880,N/A,Soltero,4,Medellín,2021-09-21,1
+360,51,N/A,1676,N/A,N/A,0,Barranquilla,2019-02-26,2
+361,69,Femenino,1084,N/A,Viudo,4,Barranquilla,2022-11-09,4
+362,27,Masculino,1727,Primaria,Viudo,4,N/A,2020-08-04,2
+363,36,Femenino,1670,Primaria,Casado,0,Medellín,2021-04-01,4
+364,75,Masculino,2023,N/A,Casado,1,Barranquilla,2023-01-09,3
+365,18,Masculino,1518,Universitario,N/A,2,Barranquilla,2022-04-14,2
+366,21,N/A,1622,Maestría,Casado,2,Bogotá,2020-04-28,4
+367,33,Masculino,1240,N/A,N/A,4,Bogotá,2022-05-09,3
+368,41,Femenino,2021,Maestría,Casado,4,Medellín,2021-08-11,3
+369,19,Femenino,1897,Universitario,Casado,5,N/A,2023-09-21,4
+370,49,No especifica,1868,Doctorado,N/A,4,Bogotá,2023-05-02,4
+371,41,Femenino,1204,Maestría,N/A,4,Medellín,2021-08-01,2
+372,29,Femenino,325,N/A,Soltero,3,N/A,2019-01-22,2
+373,67,No especifica,1822,N/A,N/A,4,N/A,2023-07-29,3
+374,52,Femenino,1873,Universitario,N/A,0,Medellín,2021-03-07,2
+375,50,Femenino,1727,Maestría,Casado,1,N/A,2023-07-19,1
+376,50,No especifica,1897,Universitario,Casado,3,N/A,2019-12-17,4
+377,78,Masculino,2468,Universitario,N/A,2,N/A,2019-03-02,3
+378,68,N/A,1553,Universitario,Soltero,0,Barranquilla,2021-12-10,1
+379,60,Masculino,1257,Universitario,N/A,4,Bogotá,2023-09-05,1
+380,29,Femenino,1202,Maestría,Divorciado,4,N/A,2019-01-20,2
+381,49,N/A,1094,Maestría,N/A,1,Medellín,2018-02-25,1
+382,50,Femenino,1758,N/A,N/A,4,N/A,2018-04-16,4
+383,57,N/A,1383,Universitario,Casado,5,N/A,2019-11-01,2
+384,60,No especifica,2048,Universitario,Soltero,4,Medellín,2019-01-11,2
+385,61,N/A,238,N/A,N/A,0,Bogotá,2020-01-13,2
+386,46,Femenino,1853,Doctorado,Casado,4,Barranquilla,2020-08-24,4
+387,30,N/A,789,Universitario,N/A,3,Cali,2018-11-04,4
+388,29,N/A,1255,Secundaria,Casado,4,N/A,2023-11-09,1
+389,63,Femenino,1503,Doctorado,Divorciado,3,Medellín,2020-03-12,1
+390,19,Femenino,2148,Secundaria,Casado,5,N/A,2018-04-20,1
+391,52,No especifica,1251,Maestría,Casado,4,Barranquilla,2022-07-23,3
+392,25,Femenino,1694,Doctorado,Casado,4,Bogotá,2018-12-06,2
+393,43,Femenino,1278,Universitario,Casado,3,N/A,2022-05-08,1
+394,51,Femenino,1779,Universitario,Viudo,4,Bogotá,2020-09-05,3
+395,24,Femenino,2343,N/A,Divorciado,4,Medellín,2023-03-31,3
+396,75,Masculino,1471,Secundaria,N/A,3,N/A,2018-06-17,4
+397,46,N/A,2297,Doctorado,N/A,2,Bogotá,2019-07-11,3
+398,53,Femenino,1513,Universitario,Casado,4,Medellín,2020-06-23,1
+399,38,Femenino,1317,Doctorado,Casado,4,N/A,2018-04-15,2
+400,53,No especifica,630,Universitario,N/A,1,Medellín,2023-08-10,4
+401,27,N/A,970,Universitario,N/A,4,Bogotá,2018-05-26,1
+402,41,Masculino,1991,Universitario,Casado,4,Medellín,2020-05-23,4
+403,49,Masculino,2483,N/A,Casado,2,N/A,2018-10-26,3
+404,66,No especifica,1202,N/A,Casado,1,Barranquilla,2022-10-03,1
+405,53,Femenino,2242,Universitario,Soltero,0,Medellín,2019-10-08,1
+406,41,N/A,908,Universitario,Viudo,4,Bogotá,2019-09-30,2
+407,40,No especifica,982,Doctorado,Casado,2,Barranquilla,2020-02-23,3
+408,79,Masculino,1744,Doctorado,Soltero,4,N/A,2020-06-15,3
+409,54,No especifica,1124,Universitario,Viudo,0,N/A,2019-01-06,4
+410,29,Masculino,1301,N/A,Casado,0,Cali,2019-05-02,3
+411,72,Femenino,1293,Universitario,Divorciado,4,N/A,2023-07-31,1
+412,30,Femenino,1933,N/A,N/A,4,Medellín,2021-09-22,2
+413,40,Femenino,1038,Universitario,N/A,2,Medellín,2018-07-11,4
+414,47,Masculino,1070,Secundaria,Casado,5,Bogotá,2019-12-31,1
+415,34,Femenino,1321,Secundaria,Casado,2,N/A,2020-08-14,2
+416,79,Masculino,2039,Maestría,Soltero,3,Bogotá,2019-01-16,2
+417,30,N/A,1484,Universitario,Divorciado,0,Medellín,2020-03-08,3
+418,76,N/A,2319,N/A,N/A,4,N/A,2018-08-27,2
+419,36,Masculino,2711,Maestría,Viudo,0,Bogotá,2021-01-10,2
+420,66,Masculino,1621,Doctorado,Casado,0,Bogotá,2021-10-18,4
+421,29,Masculino,1198,Universitario,Divorciado,4,Bogotá,2022-03-08,1
+422,78,Femenino,2577,Secundaria,N/A,4,Bogotá,2022-07-26,1
+423,36,Masculino,1556,N/A,Divorciado,5,Bogotá,2018-02-06,1
+424,26,No especifica,1705,N/A,Casado,1,N/A,2023-06-20,1
+425,45,Masculino,1654,Universitario,N/A,1,Bogotá,2021-11-26,1
+426,69,Masculino,1228,Universitario,Viudo,4,Cali,2022-01-30,1
+427,33,N/A,1362,Universitario,N/A,0,Bogotá,2021-05-09,3
+428,29,Femenino,1358,N/A,Divorciado,1,Medellín,2023-07-16,1
+429,42,Masculino,929,Maestría,Casado,4,Medellín,2020-04-12,4
+430,69,Femenino,1236,Universitario,N/A,5,Bogotá,2019-08-20,2
+431,70,Femenino,1034,Maestría,Soltero,1,Barranquilla,2019-12-01,4
+432,40,N/A,2034,Secundaria,Casado,4,Medellín,2022-07-05,3
+433,33,Femenino,1843,Universitario,Soltero,3,Cali,2023-07-12,4
+434,74,Masculino,1981,Secundaria,Soltero,1,Bogotá,2019-03-17,2
+435,56,Masculino,1825,Secundaria,N/A,5,N/A,2023-02-04,2
+436,70,N/A,1503,N/A,N/A,4,N/A,2022-06-29,3
+437,59,Femenino,1671,Primaria,N/A,4,Bogotá,2022-03-10,3
+438,75,Masculino,970,N/A,N/A,4,Medellín,2020-12-30,4
+439,56,Femenino,1745,Maestría,Divorciado,2,N/A,2019-07-22,2
+440,31,Femenino,1331,N/A,Casado,2,Medellín,2018-08-24,3
+441,22,Femenino,2196,Primaria,N/A,1,Medellín,2021-07-28,1
+442,52,Femenino,2639,N/A,Soltero,4,Bogotá,2021-03-31,3
+443,35,Femenino,2240,Maestría,N/A,3,N/A,2020-10-29,4
+444,26,Femenino,1090,Universitario,Viudo,4,N/A,2023-10-09,10
+445,75,No especifica,1618,N/A,Divorciado,3,Medellín,2023-01-15,1
+446,34,Masculino,1103,Secundaria,Casado,4,Bogotá,2018-08-13,3
+447,24,Masculino,1446,Primaria,Casado,1,Bogotá,2023-01-17,3
+448,63,Femenino,1238,Primaria,N/A,5,N/A,2019-08-05,3
+449,30,Masculino,2414,Primaria,Casado,4,Bogotá,2018-06-18,3
+450,57,Femenino,1589,Maestría,Divorciado,3,Medellín,2022-01-05,1
+451,59,N/A,1850,N/A,Viudo,5,Bogotá,2018-01-14,4
+452,26,Masculino,1591,Secundaria,Casado,4,Cali,2021-12-14,1
+453,67,Masculino,1615,N/A,N/A,3,Cali,2023-02-14,4
+454,44,Masculino,1864,Universitario,Divorciado,4,Medellín,2022-03-24,2
+455,49,N/A,1314,Universitario,Soltero,4,Cali,2022-08-17,4
+456,22,Femenino,1575,N/A,Casado,0,N/A,2022-04-21,2
+457,46,No especifica,2317,Secundaria,Casado,4,Bogotá,2020-11-17,3
+458,54,Femenino,2677,Universitario,Soltero,4,Medellín,2022-09-28,2
+459,55,No especifica,1850,Universitario,N/A,4,Barranquilla,2019-03-22,1
+460,25,Masculino,1767,Primaria,Casado,4,Bogotá,2019-12-17,3
+461,49,Masculino,1663,Doctorado,N/A,1,Barranquilla,2020-03-29,4
+462,34,Femenino,2122,Secundaria,Casado,4,Medellín,2023-11-22,1
+463,62,N/A,1486,Primaria,N/A,5,Medellín,2019-03-02,4
+464,21,Femenino,943,Secundaria,Casado,4,N/A,2021-01-29,4
+465,53,N/A,886,Doctorado,Soltero,1,Bogotá,2022-04-14,1
+466,48,No especifica,769,Universitario,Casado,1,Cali,2020-04-29,2
+467,36,N/A,1604,Doctorado,Casado,4,Cali,2022-03-26,2
+468,78,Femenino,1262,N/A,N/A,4,N/A,2021-02-03,3
+469,71,Femenino,1513,N/A,Soltero,0,Medellín,2022-08-30,1
+470,56,No especifica,1630,Primaria,N/A,3,Bogotá,2023-06-25,2
+471,36,Femenino,1236,N/A,Casado,4,Bogotá,2018-10-04,2
+472,56,Masculino,1051,N/A,N/A,4,Medellín,2022-12-12,1
+473,62,N/A,1727,Doctorado,Casado,2,N/A,2023-04-24,3
+474,30,N/A,1745,Maestría,Divorciado,4,Bogotá,2023-11-23,2
+475,75,Femenino,1409,Doctorado,N/A,4,N/A,2019-06-30,3
+476,37,Masculino,2198,Doctorado,N/A,4,N/A,2018-04-20,1
+477,78,Masculino,1756,N/A,Divorciado,1,N/A,2019-06-29,4
+478,56,Masculino,725,Universitario,Soltero,5,Cali,2020-01-13,3
+479,18,Masculino,1868,Secundaria,Viudo,1,Medellín,2021-07-13,3
+480,20,N/A,725,N/A,Casado,5,N/A,2023-02-19,1
+481,79,N/A,981,Secundaria,Divorciado,4,N/A,2020-12-24,3
+482,49,Femenino,1196,N/A,Casado,2,Medellín,2018-11-29,3
+483,42,No especifica,572,Secundaria,N/A,1,Barranquilla,2022-03-17,2
+484,73,Masculino,2163,N/A,Soltero,5,Cali,2021-03-02,1
+485,50,Femenino,1077,N/A,Viudo,1,Bogotá,2019-08-15,4
+486,55,N/A,2130,N/A,N/A,4,Bogotá,2020-02-22,2
+487,23,Masculino,1761,N/A,N/A,1,Medellín,2019-06-24,3
+488,75,Masculino,1835,Secundaria,Casado,2,Cali,2022-04-08,4
+489,61,Femenino,1502,Universitario,N/A,2,Barranquilla,2022-02-28,1
+490,62,N/A,755,N/A,Soltero,5,N/A,2019-09-11,1
+491,49,Masculino,1406,Secundaria,Divorciado,5,Bogotá,2023-01-08,2
+492,62,N/A,1319,Primaria,Soltero,4,N/A,2020-09-18,1
+493,78,Femenino,1677,Universitario,Divorciado,2,Bogotá,2023-11-17,2
+494,64,Femenino,1415,Universitario,N/A,2,Medellín,2023-12-11,2
+495,38,N/A,1942,N/A,N/A,0,N/A,2022-06-05,2
+496,53,Masculino,1223,Doctorado,N/A,4,Cali,2022-02-27,3
+497,36,Masculino,96,Secundaria,Viudo,4,Barranquilla,2019-06-06,3
+498,37,Masculino,2016,N/A,Divorciado,1,Bogotá,2020-07-05,4
+499,74,Masculino,2386,Secundaria,N/A,3,Medellín,2019-12-18,1
+500,35,Masculino,1478,Maestría,Casado,4,Bogotá,2023-04-21,1
+501,64,N/A,1251,Universitario,N/A,4,Barranquilla,2019-07-14,1
+502,66,N/A,885,N/A,Casado,4,Bogotá,2020-08-26,3
+503,31,Femenino,2093,N/A,N/A,0,Bogotá,2020-12-13,3
+504,32,Femenino,1996,Maestría,Viudo,3,Medellín,2020-06-08,2
+505,48,Femenino,931,Maestría,Soltero,5,Cali,2020-03-03,1
+506,18,Femenino,1084,Secundaria,Viudo,2,Barranquilla,2020-09-08,4
+507,71,N/A,1213,N/A,Casado,4,Medellín,2020-03-12,4
+508,20,Masculino,2193,Secundaria,N/A,4,N/A,2018-02-12,2
+509,33,Femenino,1694,Doctorado,Divorciado,4,Bogotá,2022-05-29,2
+510,74,Masculino,2816,N/A,Soltero,2,N/A,2022-11-13,2
+511,29,No especifica,1941,Doctorado,Soltero,4,Bogotá,2018-12-16,3
+512,33,Masculino,1291,Universitario,Divorciado,4,Bogotá,2022-04-17,4
+513,41,Femenino,1228,Universitario,N/A,5,Medellín,2021-02-03,2
+514,45,Masculino,919,Doctorado,N/A,3,Bogotá,2023-08-11,4
+515,25,Masculino,1804,Universitario,Viudo,4,Medellín,2022-11-16,2
+516,53,Masculino,1691,N/A,N/A,2,N/A,2019-08-07,3
+517,25,Masculino,2200,N/A,N/A,2,N/A,2019-03-08,1
+518,75,Masculino,760,Primaria,Viudo,3,Bogotá,2023-04-17,4
+519,77,Masculino,1155,Universitario,N/A,4,Medellín,2023-10-02,1
+520,67,Femenino,755,Universitario,Casado,4,Bogotá,2021-09-10,3
+521,45,Masculino,1533,Secundaria,Casado,4,Medellín,,2
+522,58,Femenino,2117,Doctorado,N/A,5,Medellín,2023-07-24,4
+523,49,N/A,1478,Universitario,Viudo,2,Medellín,2021-04-04,3
+524,44,Femenino,1085,N/A,Casado,4,N/A,2021-03-08,4
+525,49,N/A,1650,Maestría,Casado,4,Medellín,2018-10-26,2
+526,34,Femenino,1025,Universitario,N/A,4,N/A,2023-04-24,3
+527,50,N/A,1309,Maestría,N/A,3,Medellín,2020-02-28,1
+528,46,No especifica,777,N/A,N/A,5,N/A,2020-04-29,4
+529,30,N/A,1342,Universitario,Divorciado,0,N/A,2021-10-09,2
+530,63,Femenino,2045,N/A,Casado,3,Cali,2021-03-23,3
+531,52,No especifica,1727,Doctorado,Casado,4,N/A,2023-05-04,4
+532,23,Femenino,1116,Primaria,Casado,0,Bogotá,2020-05-27,3
+533,64,Femenino,1161,N/A,N/A,2,Medellín,2021-02-12,3
+534,42,No especifica,1068,N/A,Soltero,0,N/A,2022-04-27,3
+535,49,Femenino,1597,Primaria,N/A,4,Bogotá,2022-07-05,2
+536,27,Femenino,1856,N/A,Viudo,1,Medellín,2023-03-19,4
+537,73,No especifica,1677,Doctorado,Casado,4,N/A,2021-10-14,1
+538,47,N/A,2742,Secundaria,Casado,3,Barranquilla,2018-05-25,4
+539,22,Femenino,651,Maestría,N/A,1,N/A,2021-04-17,2
+540,50,Masculino,2343,Universitario,Soltero,3,Medellín,2023-02-05,2
+541,49,Masculino,1621,N/A,Viudo,4,N/A,2023-01-29,4
+542,35,No especifica,2122,N/A,Soltero,5,N/A,2023-02-10,3
+543,66,N/A,1526,Primaria,Casado,4,Bogotá,2021-01-03,4
+544,28,Femenino,1556,Maestría,N/A,2,N/A,2021-02-25,1
+545,43,Masculino,1283,Universitario,N/A,2,Medellín,2022-10-01,3
+546,49,Femenino,931,Primaria,Casado,4,Cali,2019-07-22,2
+547,76,Femenino,1850,Universitario,Casado,4,Bogotá,2022-12-19,1
+548,44,Masculino,592,Doctorado,Divorciado,4,Cali,2019-06-15,4
+549,66,No especifica,496,N/A,Casado,3,N/A,2022-04-11,4
+550,50,No especifica,2349,N/A,Casado,4,Barranquilla,2019-11-12,3
+551,18,Femenino,1519,Universitario,N/A,4,Medellín,2023-09-02,4
+552,38,Femenino,915,Universitario,Soltero,4,Medellín,2020-12-06,3
+553,72,Masculino,1209,Maestría,N/A,4,Medellín,2019-12-30,2
+554,23,N/A,1871,N/A,N/A,4,Bogotá,2022-09-26,3
+555,22,N/A,1556,Doctorado,Casado,4,Medellín,,4
+556,20,Masculino,1820,N/A,N/A,4,Bogotá,2019-10-30,2
+557,70,N/A,1517,Doctorado,N/A,0,Barranquilla,2022-06-01,2
+558,40,N/A,795,Secundaria,N/A,4,Cali,2019-11-12,2
+559,70,Femenino,1924,Maestría,Viudo,4,N/A,2020-08-30,1
+560,54,Masculino,1319,N/A,Divorciado,5,N/A,2023-11-03,3
+561,34,Masculino,2337,N/A,Casado,2,Barranquilla,2020-04-06,2
+562,18,Masculino,2111,N/A,Soltero,2,Medellín,2018-10-24,2
+563,68,Masculino,2317,Primaria,N/A,4,Medellín,2021-06-07,2
+564,62,Masculino,1887,Universitario,Viudo,4,Medellín,2023-11-23,2
+565,21,N/A,1619,N/A,N/A,4,Cali,2022-09-25,1
+566,79,Femenino,1164,N/A,N/A,4,Medellín,2023-07-18,4
+567,49,Femenino,1236,Doctorado,N/A,4,Bogotá,2018-11-26,3
+568,49,Femenino,1533,N/A,Divorciado,4,Barranquilla,2021-03-01,3
+569,51,N/A,1069,Doctorado,Soltero,4,Cali,2023-03-06,2
+570,56,Masculino,1278,Universitario,N/A,4,Cali,2019-01-17,4
+571,43,N/A,1257,Universitario,N/A,3,N/A,2023-12-26,3
+572,51,N/A,1108,Universitario,Casado,1,Cali,2020-04-22,4
+573,71,N/A,1243,Primaria,N/A,2,N/A,2019-01-31,4
+574,20,Masculino,1582,Maestría,Casado,4,Bogotá,2019-03-26,2
+575,67,N/A,379,Primaria,Soltero,4,N/A,2021-09-16,2
+576,29,Femenino,1549,Primaria,N/A,1,N/A,2023-06-10,1
+577,49,Femenino,1380,Secundaria,N/A,5,Barranquilla,2021-08-01,1
+578,71,Femenino,1188,Universitario,Casado,4,Medellín,2021-07-21,2
+579,22,Femenino,1020,Doctorado,N/A,3,N/A,2023-08-30,1
+580,74,Femenino,2110,N/A,N/A,4,Cali,2021-07-17,2
+581,34,Masculino,1116,Universitario,Casado,1,Barranquilla,2023-01-24,3
+582,64,Femenino,2048,Primaria,N/A,1,N/A,2018-07-05,10
+583,40,Femenino,1596,Universitario,Casado,4,N/A,2021-05-18,3
+584,31,Femenino,1651,Universitario,Divorciado,4,Cali,2021-12-08,2
+585,49,N/A,1648,Maestría,N/A,4,Bogotá,2018-09-10,4
+586,68,No especifica,1492,Universitario,Divorciado,0,Bogotá,2018-01-19,2
+587,55,Masculino,1835,Universitario,N/A,5,N/A,2021-03-05,4
+588,49,Masculino,1116,N/A,N/A,4,Bogotá,2018-08-11,2
+589,55,N/A,1642,N/A,Casado,5,Medellín,2018-01-03,3
+590,67,Femenino,556,Universitario,Soltero,5,Cali,2021-06-13,2
+591,47,No especifica,1650,Universitario,Soltero,1,Medellín,2020-05-03,3
+592,68,N/A,1670,Doctorado,Soltero,5,Barranquilla,2022-01-28,3
+593,49,Masculino,1094,Universitario,N/A,3,Medellín,2018-08-16,3
+594,69,Masculino,1572,Doctorado,N/A,4,Barranquilla,2022-08-05,3
+595,55,No especifica,1319,N/A,Divorciado,0,N/A,2019-05-14,3
+596,47,Masculino,1957,Doctorado,Casado,4,Barranquilla,2023-03-01,4
+597,68,Masculino,1663,Universitario,N/A,4,Barranquilla,2023-07-09,1
+598,22,N/A,934,Maestría,N/A,0,Medellín,2021-03-08,4
+599,46,Masculino,1164,Doctorado,Casado,3,Medellín,2021-07-23,1
+600,21,Masculino,572,Universitario,Divorciado,0,Medellín,2020-12-12,2
+601,27,Masculino,1582,N/A,N/A,5,N/A,2019-12-16,2
+602,73,Masculino,1012,Universitario,Soltero,1,Cali,2020-08-05,2
+603,34,Femenino,686,N/A,Soltero,4,Medellín,2020-05-19,1
+604,34,Masculino,1168,Universitario,N/A,4,Cali,2020-12-06,1
+605,51,N/A,1149,N/A,Casado,1,Cali,2018-04-04,2
+606,23,Femenino,1404,N/A,Viudo,5,Barranquilla,2019-07-14,2
+607,70,N/A,1288,Universitario,N/A,5,N/A,2022-11-11,1
+608,49,Masculino,808,N/A,Casado,4,Medellín,2019-03-12,1
+609,60,Masculino,1550,Universitario,N/A,4,Cali,2020-05-01,3
+610,40,N/A,1389,N/A,Casado,2,N/A,2018-07-24,3
+611,72,Femenino,1858,Universitario,N/A,4,Bogotá,2021-01-04,4
+612,33,Femenino,1604,N/A,Casado,4,Cali,2018-03-18,1
+613,25,Masculino,2130,Doctorado,Casado,1,Bogotá,2020-03-26,1
+614,21,N/A,1589,Secundaria,Casado,4,Medellín,2020-02-07,1
+615,21,Masculino,1736,Universitario,Viudo,0,N/A,2018-04-16,1
+616,73,Femenino,1756,Doctorado,N/A,5,Medellín,2023-11-06,4
+617,42,Masculino,1449,Universitario,Casado,5,Medellín,2022-10-13,2
+618,44,Femenino,1491,Doctorado,Viudo,2,Medellín,2022-01-05,2
+619,49,No especifica,2004,Primaria,Soltero,1,Medellín,2018-09-02,4
+620,67,Femenino,1897,Primaria,Soltero,1,Medellín,2021-11-06,2
+621,78,Femenino,919,Universitario,Casado,4,Cali,2020-09-08,1
+622,68,Masculino,1447,N/A,Divorciado,4,Bogotá,2022-10-03,1
+623,36,No especifica,2150,N/A,N/A,4,Cali,2018-05-22,2
+624,38,No especifica,2490,Universitario,N/A,4,Cali,2020-06-11,1
+625,22,Masculino,1705,Doctorado,Casado,4,N/A,2021-10-23,1
+626,59,N/A,525,N/A,Divorciado,3,Barranquilla,2019-06-29,1
+627,78,Femenino,1239,N/A,N/A,4,Barranquilla,2022-01-09,1
+628,39,Masculino,1696,N/A,Viudo,4,Cali,2020-02-02,4
+629,38,Femenino,1641,Universitario,N/A,4,Bogotá,2019-09-16,1
+630,18,Masculino,966,N/A,N/A,4,N/A,2019-10-18,3
+631,22,Femenino,958,Doctorado,Soltero,4,Medellín,2021-06-01,1
+632,29,Masculino,1402,Universitario,N/A,4,N/A,2018-02-12,3
+633,63,Femenino,1724,Maestría,N/A,5,Barranquilla,2020-10-23,1
+634,51,Femenino,238,Maestría,Casado,4,Cali,2022-07-19,4
+635,66,Masculino,1581,Maestría,Divorciado,4,N/A,2021-07-15,1
+636,62,Femenino,1586,N/A,Viudo,1,Bogotá,2019-08-19,2
+637,44,Masculino,-9999,N/A,Soltero,4,Bogotá,2020-10-09,3
+638,43,N/A,1155,N/A,N/A,4,Medellín,2023-10-12,3
+639,64,Femenino,1161,Doctorado,Casado,2,Cali,2020-08-15,3
+640,73,Femenino,1927,Doctorado,Divorciado,4,N/A,2019-07-15,2
+641,49,Femenino,1887,N/A,Casado,5,Cali,2021-08-23,3
+642,65,Masculino,2053,Universitario,Casado,4,N/A,2021-08-05,2
+643,78,Femenino,1898,Doctorado,Casado,2,Medellín,2022-12-27,2
+644,43,N/A,1073,Universitario,N/A,4,Bogotá,2022-03-31,1
+645,53,No especifica,2507,Primaria,Viudo,3,Barranquilla,2020-04-29,2
+646,18,No especifica,2291,N/A,Casado,2,Barranquilla,2021-07-02,2
+647,25,No especifica,651,Doctorado,N/A,4,Barranquilla,2022-03-14,1
+648,69,N/A,1484,N/A,N/A,3,N/A,2022-12-20,2
+649,64,Masculino,1493,N/A,N/A,0,Medellín,2022-10-08,2
+650,73,N/A,1115,N/A,Soltero,5,N/A,2019-08-29,3
+651,31,Femenino,721,Secundaria,N/A,4,Bogotá,2022-01-26,3
+652,45,Femenino,1764,N/A,Viudo,0,Bogotá,2021-07-18,4
+653,19,Femenino,1299,N/A,Casado,4,Barranquilla,2020-01-16,3
+654,43,Femenino,1553,Doctorado,N/A,4,Barranquilla,2019-07-12,4
+655,31,No especifica,1727,Universitario,N/A,5,Medellín,2023-10-13,3
+656,76,Femenino,1667,Primaria,Casado,1,N/A,2020-07-30,2
+657,73,Masculino,1224,Universitario,Soltero,3,Bogotá,2021-06-23,2
+658,24,N/A,1555,Universitario,Divorciado,1,Bogotá,2020-07-28,2
+659,20,No especifica,2278,Primaria,Casado,0,Cali,2022-05-30,3
+660,40,Femenino,1555,Universitario,Soltero,2,Cali,2022-09-22,3
+661,35,Femenino,811,Universitario,N/A,2,Bogotá,2020-09-11,2
+662,55,Masculino,826,N/A,N/A,4,Bogotá,2022-05-07,4
+663,32,Femenino,2025,N/A,Divorciado,0,Medellín,2021-08-29,1
+664,49,N/A,2319,Universitario,N/A,4,Medellín,2023-02-18,4
+665,45,N/A,903,Doctorado,Casado,5,Bogotá,2019-10-24,1
+666,56,N/A,1236,Maestría,Soltero,3,N/A,2018-02-02,1
+667,74,N/A,1288,Doctorado,N/A,2,Cali,2022-12-22,1
+668,34,N/A,2617,Universitario,N/A,2,Bogotá,2023-10-22,2
+669,61,N/A,849,Doctorado,N/A,1,N/A,2023-03-05,3
+670,42,Masculino,1742,N/A,Casado,1,Bogotá,2021-03-02,1
+671,34,Masculino,1591,N/A,N/A,4,Cali,2018-03-02,1
+672,30,Femenino,1517,N/A,Soltero,4,N/A,2022-03-24,2
+673,42,Femenino,1037,Doctorado,Soltero,4,Medellín,2018-09-29,4
+674,27,N/A,2677,Primaria,N/A,1,Medellín,2021-04-14,4
+675,35,Masculino,1092,Secundaria,N/A,1,Medellín,2022-12-12,3
+676,51,Femenino,1532,Primaria,Soltero,5,Medellín,2021-02-28,3
+677,25,No especifica,1091,N/A,Casado,4,Cali,2021-01-30,2
+678,57,N/A,1605,N/A,N/A,1,Barranquilla,2018-11-06,4
+679,59,Femenino,1864,N/A,Soltero,3,Barranquilla,2021-08-08,1
+680,58,Masculino,1046,Secundaria,Viudo,5,Barranquilla,2022-10-12,2
+681,23,Femenino,1171,Doctorado,Casado,4,Bogotá,2018-12-04,3
+682,69,Masculino,1557,Universitario,N/A,0,Medellín,2018-01-10,3
+683,43,No especifica,1459,Primaria,Soltero,5,Medellín,2018-02-18,4
+684,49,Femenino,1046,Primaria,Viudo,0,N/A,2022-02-19,1
+685,76,Masculino,1991,Maestría,Soltero,2,N/A,2021-09-06,2
+686,73,Masculino,1709,Secundaria,Soltero,4,Bogotá,2020-01-01,2
+687,76,Masculino,1987,Universitario,N/A,4,Bogotá,2020-03-05,3
+688,50,Femenino,1016,Primaria,Casado,4,N/A,2022-07-07,1
+689,70,Masculino,1848,Universitario,N/A,4,N/A,2018-05-13,4
+690,39,No especifica,1572,Doctorado,Casado,4,Medellín,2023-11-01,3
+691,38,Masculino,2182,Universitario,N/A,5,Barranquilla,2023-10-06,4
+692,21,Masculino,797,Primaria,Casado,4,Medellín,2019-01-11,4
+693,79,Femenino,1569,N/A,Divorciado,4,Barranquilla,2018-09-28,1
+694,79,Masculino,2048,Secundaria,N/A,4,Medellín,2022-02-15,1
+695,41,Masculino,1110,N/A,N/A,0,Bogotá,2023-11-29,2
+696,72,No especifica,2364,Universitario,Casado,4,N/A,2018-03-17,4
+697,26,N/A,2617,N/A,N/A,2,Medellín,2023-05-11,2
+698,20,N/A,1378,N/A,N/A,3,Medellín,2022-07-25,1
+699,48,N/A,1519,Universitario,N/A,4,Cali,2018-11-25,3
+700,57,Femenino,1553,Universitario,Casado,4,N/A,2023-12-10,2
+701,53,Masculino,1344,Secundaria,N/A,4,Medellín,2018-02-10,4
+702,41,No especifica,725,Universitario,Soltero,1,Cali,2021-04-05,3
+703,23,Masculino,1814,N/A,Casado,5,Medellín,2023-08-19,2
+704,49,Femenino,616,Secundaria,Casado,5,N/A,2018-01-13,4
+705,21,Masculino,952,Universitario,N/A,4,Bogotá,2020-07-12,3
+706,23,Femenino,1138,Universitario,Viudo,4,N/A,2023-01-17,4
+707,68,No especifica,1822,Maestría,N/A,5,N/A,2021-05-17,4
+708,79,N/A,2180,Primaria,N/A,4,Medellín,2021-04-29,1
+709,74,Masculino,1539,N/A,Casado,4,Medellín,2019-10-15,4
+710,49,No especifica,1648,N/A,Soltero,4,N/A,2022-08-31,1
+711,25,N/A,2163,N/A,Soltero,0,N/A,2019-09-13,3
+712,43,Masculino,2577,Universitario,Casado,4,N/A,2023-05-17,1
+713,68,Femenino,1238,Doctorado,Soltero,4,Cali,2022-07-04,3
+714,62,Femenino,1220,Secundaria,N/A,5,Medellín,2019-02-21,3
+715,61,No especifica,2435,Universitario,N/A,4,Medellín,2019-10-26,3
+716,22,Femenino,1447,Secundaria,Viudo,4,N/A,2022-11-14,3
+717,43,N/A,1972,Maestría,Casado,2,Bogotá,2021-10-11,4
+718,36,Masculino,120,N/A,Divorciado,5,Medellín,2018-05-28,3
+719,37,Masculino,1330,Primaria,Viudo,4,Barranquilla,2023-08-08,3
+720,29,Femenino,1415,N/A,N/A,4,Barranquilla,2021-10-20,3
+721,64,Masculino,1581,Doctorado,N/A,3,Bogotá,2022-09-22,1
+722,18,N/A,1161,Doctorado,N/A,4,Cali,2019-02-06,3
+723,31,N/A,1101,N/A,Divorciado,4,Barranquilla,2022-02-24,3
+724,49,Masculino,2316,N/A,Viudo,1,N/A,2023-07-25,1
+725,55,Femenino,1967,Doctorado,Soltero,4,Barranquilla,2018-08-17,3
+726,54,N/A,1171,Universitario,N/A,4,N/A,2022-05-18,2
+727,28,No especifica,2086,Maestría,N/A,4,N/A,2018-09-25,3
+728,20,Femenino,942,Secundaria,Divorciado,4,Bogotá,2021-11-29,3
+729,50,Masculino,1453,Maestría,N/A,5,Medellín,2022-12-22,2
+730,23,Femenino,1452,N/A,Viudo,3,Cali,2020-10-31,3
+731,67,Masculino,1836,Primaria,N/A,3,Medellín,2021-09-05,4
+732,27,Masculino,2711,Maestría,N/A,5,Medellín,2018-05-06,4
+733,22,N/A,1691,Doctorado,Divorciado,4,Cali,2022-09-22,1
+734,40,Femenino,1236,N/A,Casado,5,Barranquilla,2021-01-17,1
+735,27,N/A,1775,N/A,Viudo,4,Bogotá,2021-10-07,1
+736,61,Femenino,333,Doctorado,Casado,4,Medellín,2019-11-20,4
+737,19,Masculino,1654,Maestría,Soltero,4,Barranquilla,2021-07-04,3
+738,30,Femenino,1996,N/A,Casado,4,Cali,2021-05-17,4
+739,57,Masculino,1650,Primaria,Casado,5,Medellín,2018-10-08,3
+740,19,Femenino,897,Maestría,Casado,5,Medellín,2019-03-19,3
+741,49,Femenino,1247,Secundaria,Viudo,4,Medellín,2023-02-07,1
+742,49,Femenino,1321,Universitario,Soltero,0,Barranquilla,2020-04-16,1
+743,34,No especifica,1836,N/A,Casado,4,N/A,2019-01-24,4
+744,26,Femenino,1751,Maestría,N/A,4,N/A,2019-09-09,4
+745,32,Femenino,1557,Doctorado,N/A,4,Medellín,2018-05-27,1
+746,41,Masculino,1743,Secundaria,Divorciado,4,Medellín,2019-06-05,2
+747,55,Masculino,1898,Universitario,Casado,4,Bogotá,2019-09-22,1
+748,52,Femenino,1341,N/A,Soltero,2,Bogotá,,1
+749,66,No especifica,775,Secundaria,Casado,0,N/A,2018-10-16,1
+750,79,Femenino,1694,Doctorado,Divorciado,4,Barranquilla,2021-11-10,3
+751,77,N/A,1582,Maestría,Soltero,4,Cali,2018-01-14,2
+752,67,Femenino,1326,Primaria,Viudo,4,Barranquilla,2018-09-14,3
+753,26,Femenino,1235,Universitario,Soltero,4,Bogotá,2022-09-18,3
+754,51,Masculino,1684,Secundaria,Viudo,4,Bogotá,2021-11-24,4
+755,52,N/A,1062,Universitario,Soltero,4,Bogotá,2021-05-15,1
+756,18,No especifica,2281,Primaria,N/A,3,Medellín,2020-05-07,4
+757,57,N/A,2165,Secundaria,N/A,4,Medellín,2021-04-10,1
+758,49,No especifica,1909,N/A,Divorciado,4,N/A,2019-04-09,1
+759,39,Masculino,1769,Doctorado,Divorciado,1,N/A,2018-09-27,3
+760,77,N/A,1947,Secundaria,Soltero,4,N/A,2021-05-29,2
+761,49,Femenino,1650,Doctorado,N/A,4,N/A,2021-04-21,1
+762,28,Masculino,1189,N/A,Casado,4,Medellín,2018-03-13,3
+763,31,No especifica,779,N/A,Divorciado,0,Bogotá,2021-07-30,2
+764,77,Masculino,2061,N/A,N/A,4,Bogotá,2023-10-23,2
+765,47,N/A,1431,Maestría,Viudo,4,Medellín,2022-10-17,1
+766,52,Femenino,1619,N/A,Viudo,4,N/A,2019-05-12,4
+767,54,Masculino,1791,N/A,N/A,3,N/A,2020-09-14,4
+768,22,Femenino,2063,Universitario,Casado,4,N/A,2020-06-28,1
+769,43,N/A,1202,N/A,N/A,5,Barranquilla,2019-01-08,3
+770,79,N/A,1341,Primaria,Casado,2,N/A,2018-12-28,3
+771,21,Masculino,1513,N/A,Casado,5,Medellín,2023-11-11,4
+772,59,N/A,1171,Doctorado,Viudo,4,N/A,2021-09-06,2
+773,35,Masculino,1577,Maestría,N/A,5,Barranquilla,2018-11-20,2
+774,57,Femenino,687,N/A,N/A,4,N/A,2019-07-29,4
+775,56,Femenino,1965,Maestría,N/A,1,Medellín,2020-01-06,4
+776,31,Femenino,2617,Maestría,Casado,4,Bogotá,2021-04-30,2
+777,49,Femenino,1681,N/A,Casado,4,Medellín,2022-08-23,2
+778,68,N/A,2093,N/A,Soltero,1,Medellín,2023-03-23,1
+779,55,No especifica,1631,Universitario,Soltero,4,Barranquilla,2019-12-20,1
+780,40,Masculino,828,Universitario,Soltero,1,Medellín,2020-02-20,2
+781,49,Masculino,2004,Universitario,Casado,5,Medellín,2020-10-16,2
+782,32,Femenino,1028,Doctorado,Casado,4,Barranquilla,2021-11-04,2
+783,42,Femenino,1729,Doctorado,N/A,3,N/A,2021-11-27,1
+784,34,Femenino,1282,Universitario,N/A,4,Bogotá,2019-10-26,1
+785,49,Femenino,1727,Universitario,Casado,4,N/A,2022-11-08,1
+786,70,Masculino,1409,N/A,N/A,3,Medellín,2018-01-11,3
+787,68,No especifica,1406,N/A,N/A,0,Barranquilla,2020-11-04,4
+788,56,Femenino,2812,N/A,N/A,0,Bogotá,2019-08-08,3
+789,68,Femenino,1362,Universitario,Viudo,0,Cali,2020-12-11,4
+790,23,N/A,1070,Universitario,Casado,0,Barranquilla,2021-10-06,3
+791,24,Masculino,572,Universitario,N/A,4,N/A,2021-12-22,1
+792,68,Femenino,1072,Maestría,Viudo,3,N/A,2023-01-29,2
+793,59,N/A,1728,Universitario,N/A,4,Medellín,2022-11-25,3
+794,49,N/A,1095,N/A,N/A,2,Medellín,2020-01-13,3
+795,32,Masculino,1605,N/A,Soltero,4,Barranquilla,2022-11-12,2
+796,46,Masculino,2317,Universitario,Casado,4,Cali,2018-07-23,3
+797,50,Femenino,613,N/A,Divorciado,5,N/A,2020-12-12,4
+798,44,No especifica,1180,Maestría,Casado,4,Barranquilla,2020-08-31,1
+799,53,Femenino,1119,N/A,Casado,0,Cali,2021-10-30,1
+800,46,Femenino,1555,N/A,Casado,4,N/A,2023-02-09,1
+801,55,No especifica,960,N/A,N/A,4,Cali,2021-07-23,3
+802,74,Femenino,1452,Doctorado,Soltero,2,N/A,2020-11-20,2
+803,44,Masculino,1490,Secundaria,Casado,4,N/A,2021-03-04,1
+804,72,Femenino,1249,N/A,Soltero,3,N/A,2018-04-15,3
+805,50,Femenino,1517,Doctorado,N/A,4,Bogotá,2018-09-10,4
+806,49,Masculino,1596,N/A,Viudo,0,N/A,2018-10-22,3
+807,27,Femenino,1745,Primaria,N/A,2,Medellín,2021-03-27,1
+808,22,Masculino,1503,Maestría,Divorciado,5,Medellín,2019-07-03,4
+809,55,Femenino,1010,Primaria,Viudo,4,Medellín,2022-11-13,1
+810,30,Femenino,1239,N/A,Viudo,1,Cali,2018-10-26,1
+811,48,Masculino,769,N/A,N/A,0,Medellín,2022-10-15,1
+812,64,N/A,1794,Primaria,Casado,4,Bogotá,2023-01-18,3
+813,69,Femenino,1661,N/A,Divorciado,2,N/A,2018-04-11,2
+814,73,Masculino,2025,Secundaria,Casado,3,Cali,2022-11-10,4
+815,32,No especifica,1244,N/A,Casado,4,Medellín,2020-05-23,3
+816,46,Femenino,1848,Primaria,Viudo,2,Bogotá,2018-04-02,3
+817,25,N/A,1390,N/A,Casado,4,N/A,2019-03-23,4
+818,22,Masculino,1253,Universitario,Soltero,1,Bogotá,2018-04-19,3
+819,46,Masculino,1904,N/A,Viudo,1,Medellín,2018-11-13,1
+820,64,Femenino,962,N/A,Casado,4,Bogotá,2023-01-10,4
+821,62,Femenino,1729,Doctorado,Viudo,4,Barranquilla,2023-04-28,4
+822,19,Masculino,451,Maestría,Soltero,4,Medellín,2021-12-29,3
+823,44,Femenino,1648,N/A,N/A,1,Barranquilla,2019-03-18,1
+824,53,Femenino,3043,Secundaria,Casado,4,Bogotá,2021-05-30,3
+825,53,Femenino,1326,Secundaria,N/A,4,Cali,2022-04-01,3
+826,43,N/A,1638,N/A,Casado,4,N/A,2018-10-05,2
+827,60,Femenino,1319,Universitario,Casado,2,N/A,2019-07-23,1
+828,44,N/A,1257,N/A,Viudo,4,N/A,2020-10-06,1
+829,37,Femenino,966,N/A,Casado,0,N/A,2020-04-18,3
+830,28,Masculino,811,N/A,N/A,4,Cali,2022-05-27,3
+831,55,Femenino,1223,Universitario,Viudo,0,N/A,2018-01-30,2
+832,23,Masculino,2035,Primaria,N/A,4,Medellín,2023-04-27,2
+833,40,Femenino,1402,Universitario,Viudo,1,N/A,2023-11-04,2
+834,64,Femenino,1415,N/A,N/A,4,Barranquilla,2021-06-11,1
+835,63,Masculino,2063,Secundaria,Casado,4,Cali,2018-12-31,2
+836,29,Masculino,1868,Universitario,Casado,3,Cali,2022-12-06,2
+837,30,N/A,1485,N/A,Soltero,3,N/A,2022-12-28,4
+838,79,Femenino,2297,Doctorado,N/A,1,Barranquilla,2023-02-06,4
+839,77,N/A,2483,N/A,N/A,4,Bogotá,2020-06-23,4
+840,60,Masculino,2711,N/A,N/A,3,Cali,2019-11-29,1
+841,22,Femenino,616,Maestría,N/A,0,N/A,2023-12-19,4
+842,54,N/A,1230,N/A,Soltero,4,Medellín,2023-01-30,1
+843,48,Masculino,1972,Universitario,Casado,2,Bogotá,2018-12-17,3
+844,26,Femenino,1092,Doctorado,N/A,5,N/A,2018-06-29,2
+845,68,Femenino,1783,Secundaria,Viudo,3,Medellín,2022-02-12,2
+846,46,N/A,1134,Secundaria,Casado,4,Cali,2021-04-01,2
+847,57,Femenino,769,Secundaria,Viudo,4,Medellín,2022-12-12,1
+848,58,Femenino,784,N/A,Viudo,4,Medellín,2020-02-13,3
+849,28,Femenino,1346,Secundaria,Divorciado,4,Cali,2019-05-25,3
+850,40,Femenino,1478,Secundaria,Casado,2,Bogotá,2018-12-31,4
+851,18,Femenino,1594,N/A,Divorciado,0,Bogotá,2018-12-19,3
+852,63,No especifica,1671,N/A,N/A,4,Medellín,2021-01-11,1
+853,38,Masculino,1493,Universitario,Viudo,2,Cali,2021-06-02,4
+854,53,Masculino,2182,Universitario,N/A,5,N/A,2019-02-16,4
+855,71,Masculino,2118,N/A,Casado,4,Medellín,2020-01-05,2
+856,74,Masculino,1604,Maestría,N/A,3,Barranquilla,2018-04-28,4
+857,18,Femenino,1230,Doctorado,Viudo,4,Medellín,2019-04-27,4
+858,49,N/A,1202,N/A,Casado,4,Medellín,2018-07-11,2
+859,71,Femenino,1630,N/A,N/A,3,Cali,2018-04-17,4
+860,72,Femenino,1997,Primaria,Divorciado,3,Cali,2019-01-17,1
+861,57,N/A,2181,Universitario,Casado,3,N/A,2020-02-22,3
+862,32,N/A,723,N/A,Viudo,3,Barranquilla,2018-09-01,1
+863,38,No especifica,1605,Doctorado,N/A,3,Bogotá,2019-04-13,2
+864,64,Masculino,1566,N/A,Casado,4,Cali,2020-05-15,2
+865,70,N/A,1158,N/A,Casado,1,Medellín,2022-04-11,2
+866,26,Masculino,1616,Doctorado,N/A,1,Medellín,2021-05-18,4
+867,69,Masculino,1621,Universitario,N/A,4,Bogotá,2019-08-27,3
+868,74,N/A,2048,Secundaria,Viudo,1,N/A,2022-07-19,1
+869,43,Masculino,1606,N/A,Casado,5,Medellín,2021-01-01,4
+870,58,No especifica,312,Primaria,Casado,1,Bogotá,2023-07-09,1
+871,52,Masculino,1021,Universitario,Viudo,4,Bogotá,2022-07-17,1
+872,49,Femenino,1540,Universitario,Viudo,3,Medellín,2022-09-30,1
+873,42,Femenino,914,Primaria,Divorciado,4,Medellín,2022-06-02,1
+874,55,No especifica,1426,Maestría,Casado,4,Barranquilla,2020-05-09,2
+875,19,N/A,1240,Universitario,Casado,5,N/A,2023-02-23,1
+876,24,Masculino,1262,Secundaria,N/A,4,N/A,2021-06-30,3
+877,51,Masculino,1124,Universitario,Divorciado,4,Bogotá,2018-01-13,3
+878,34,No especifica,1715,N/A,N/A,0,Medellín,2021-01-04,4
+879,60,Femenino,1926,Doctorado,N/A,2,Barranquilla,2020-12-10,2
+880,76,Femenino,1094,N/A,N/A,4,Bogotá,2020-02-26,4
+881,68,Femenino,1482,Doctorado,N/A,0,N/A,2018-05-29,2
+882,71,Femenino,1006,Doctorado,Divorciado,4,Medellín,2022-10-21,2
+883,41,No especifica,1731,Universitario,Casado,1,Barranquilla,2023-12-10,1
+884,42,Femenino,2001,N/A,Viudo,3,N/A,2021-07-27,3
+885,69,Masculino,1670,N/A,Divorciado,0,N/A,2021-03-25,3
+886,50,Femenino,1319,N/A,N/A,2,Bogotá,2018-03-23,3
+887,66,Masculino,1383,Doctorado,Divorciado,4,Cali,2019-05-07,4
+888,46,No especifica,616,Maestría,N/A,4,N/A,2023-07-19,2
+889,49,Femenino,1873,N/A,N/A,4,Cali,2020-07-13,3
+890,39,No especifica,2372,Maestría,N/A,2,Bogotá,2021-07-20,2
+891,43,Masculino,1564,N/A,Divorciado,3,Cali,2022-05-23,3
+892,45,Femenino,249,N/A,N/A,1,Barranquilla,2022-05-16,3
+893,66,Masculino,1338,Primaria,Divorciado,2,Bogotá,2018-05-03,3
+894,66,No especifica,1822,Doctorado,N/A,4,Medellín,2019-12-09,2
+895,37,Femenino,1537,N/A,N/A,2,N/A,2020-09-17,1
+896,49,Masculino,784,Universitario,Divorciado,4,N/A,2023-08-03,3
+897,78,Femenino,1300,N/A,Casado,1,Bogotá,2019-12-11,3
+898,66,Femenino,1566,N/A,N/A,3,Bogotá,2020-03-04,4
+899,18,Masculino,1670,Secundaria,N/A,4,Medellín,2019-12-13,1
+900,30,No especifica,2252,N/A,N/A,4,N/A,2022-09-14,4
+901,68,N/A,2482,Primaria,N/A,2,Bogotá,2018-09-14,4
+902,73,No especifica,1739,Maestría,Soltero,4,Medellín,2021-04-27,3
+903,79,Masculino,2032,N/A,N/A,0,Medellín,2020-05-20,3
+904,49,Masculino,970,N/A,Divorciado,4,Bogotá,2022-09-28,4
+905,47,Masculino,1310,N/A,N/A,4,N/A,2020-03-19,3
+906,46,Femenino,1775,Secundaria,Casado,4,N/A,2018-09-28,2
+907,66,Masculino,1897,N/A,Soltero,0,Cali,2022-03-24,1
+908,62,Masculino,1490,Universitario,Casado,4,Medellín,2019-07-04,2
+909,47,Femenino,1713,N/A,N/A,4,N/A,2021-02-11,3
+910,33,Masculino,874,Universitario,N/A,4,N/A,2019-07-22,1
+911,57,Femenino,587,N/A,N/A,0,Bogotá,2018-12-25,4
+912,36,Masculino,914,Secundaria,Soltero,0,Medellín,2022-08-01,2
+913,35,Masculino,2418,Universitario,Divorciado,3,Barranquilla,2022-06-26,3
+914,18,Masculino,1564,Doctorado,Casado,3,Medellín,2021-09-19,2
+915,64,Masculino,451,N/A,N/A,1,Bogotá,2022-09-09,4
+916,49,Femenino,1012,Maestría,Casado,4,Cali,2021-09-24,1
+917,55,No especifica,1327,N/A,N/A,4,Barranquilla,2020-03-08,1
+918,68,Masculino,96,Maestría,N/A,1,Medellín,2021-07-08,4
+919,49,Femenino,2148,N/A,Divorciado,4,N/A,2020-06-05,1
+920,21,Femenino,2049,Primaria,N/A,5,Medellín,2022-10-25,2
+921,18,Femenino,1654,N/A,Casado,4,N/A,2021-05-07,2
+922,25,Femenino,1068,Universitario,N/A,4,Medellín,2018-10-14,1
+923,46,N/A,1415,Maestría,Casado,3,Medellín,2022-09-12,3
+924,72,Masculino,1037,Doctorado,Casado,1,Medellín,2022-11-21,4
+925,20,N/A,1198,Maestría,Viudo,1,Cali,2020-01-13,1
+926,49,Femenino,1389,Primaria,Casado,4,N/A,2022-02-14,4
+927,27,Femenino,1443,N/A,Viudo,0,N/A,2023-08-03,4
+928,51,Masculino,1426,Secundaria,N/A,4,N/A,2020-11-12,3
+929,72,Masculino,1115,N/A,Casado,2,Cali,2018-10-23,3
+930,49,N/A,1319,Secundaria,Casado,2,Cali,2023-08-16,3
+931,67,Masculino,1327,N/A,Soltero,1,Bogotá,2019-11-12,1
+932,24,N/A,1599,Doctorado,Casado,4,Medellín,2023-03-07,3
+933,25,N/A,1868,N/A,Casado,5,Medellín,2020-03-05,1
+934,49,N/A,874,Doctorado,Soltero,4,N/A,2018-07-22,2
+935,74,Masculino,1822,Doctorado,Soltero,1,Medellín,2018-11-21,3
+936,76,Femenino,433,Secundaria,Divorciado,4,Bogotá,2018-11-23,2
+937,71,Masculino,1045,N/A,Casado,3,Cali,2020-09-13,2
+938,68,Femenino,1061,Universitario,N/A,4,Barranquilla,2020-01-31,3
+939,25,N/A,1668,N/A,Divorciado,4,N/A,2020-11-02,4
+940,51,Masculino,1691,Maestría,Soltero,4,Medellín,2020-06-25,2
+941,52,No especifica,1431,Universitario,Viudo,5,N/A,2021-11-04,4
+942,49,Femenino,662,Primaria,N/A,3,N/A,2018-12-31,1
+943,63,N/A,1533,N/A,Viudo,4,Barranquilla,2021-05-29,1
+944,33,Femenino,931,Universitario,Casado,0,N/A,2023-10-22,3
+945,54,N/A,1062,Secundaria,N/A,3,Bogotá,2022-07-07,1
+946,71,Masculino,937,Primaria,Casado,4,Bogotá,2020-12-05,3
+947,31,Masculino,1413,Universitario,Casado,4,N/A,2018-10-01,3
+948,72,No especifica,1342,N/A,N/A,1,Medellín,2023-05-07,2
+949,65,N/A,241,Universitario,Casado,4,Barranquilla,2023-02-28,1
+950,24,Masculino,1928,Primaria,Soltero,5,Medellín,2018-05-04,1
+951,24,Masculino,1795,Universitario,Viudo,4,N/A,2021-09-14,1
+952,50,Masculino,1688,N/A,Casado,4,Bogotá,2022-08-19,3
+953,40,No especifica,2263,Primaria,N/A,4,Bogotá,2023-10-09,2
+954,36,Masculino,249,Secundaria,Divorciado,0,Bogotá,2019-03-18,3
+955,36,N/A,1267,N/A,Casado,2,Barranquilla,2021-05-25,1
+956,53,N/A,2435,Secundaria,Viudo,1,Bogotá,2020-06-29,2
+957,46,N/A,1311,Universitario,Soltero,2,Bogotá,2020-10-22,4
+958,77,No especifica,1734,N/A,Casado,4,Bogotá,2022-04-09,1
+959,19,Masculino,2644,Universitario,Casado,4,Bogotá,2022-10-08,2
+960,18,Masculino,1773,N/A,Casado,4,Medellín,2022-10-01,4
+961,64,N/A,1575,Doctorado,N/A,4,Bogotá,2019-09-18,2
+962,37,Masculino,1160,Universitario,N/A,1,Bogotá,2022-08-18,1
+963,28,N/A,1596,N/A,Divorciado,2,Medellín,2020-09-24,3
+964,19,Masculino,1115,Primaria,Divorciado,3,Medellín,2018-04-01,2
+965,29,Masculino,1051,Universitario,N/A,4,N/A,2018-07-26,2
+966,37,Femenino,1605,Primaria,Soltero,2,Cali,2020-12-24,2
+967,22,Masculino,1529,Secundaria,N/A,4,Bogotá,2023-03-27,4
+968,54,N/A,1556,N/A,Viudo,2,Bogotá,2019-05-31,2
+969,55,Femenino,1744,N/A,Soltero,4,Bogotá,2021-03-26,2
+970,26,Femenino,2208,Secundaria,Casado,4,Barranquilla,2022-11-28,1
+971,70,Masculino,1557,Secundaria,N/A,4,Bogotá,2023-03-17,1
+972,61,No especifica,1650,N/A,Casado,1,N/A,2023-06-29,1
+973,41,Masculino,2468,Doctorado,Divorciado,5,Medellín,2019-01-30,3
+974,47,Masculino,2017,Maestría,Viudo,4,N/A,2021-01-02,1
+975,76,Masculino,1676,Doctorado,N/A,1,Medellín,2018-07-06,4
+976,31,Masculino,496,N/A,Viudo,1,Bogotá,2022-05-17,3
+977,26,Femenino,1518,N/A,Casado,4,Bogotá,2022-05-11,3
+978,57,N/A,1727,N/A,N/A,4,Bogotá,2019-12-31,1
+979,49,Femenino,1397,Universitario,Viudo,4,Cali,2018-08-28,2
+980,42,Masculino,1163,Secundaria,N/A,4,Cali,2018-05-21,2
+981,39,N/A,1864,N/A,N/A,4,Barranquilla,2018-05-19,1
+982,21,N/A,2228,Universitario,Viudo,4,Medellín,2018-03-11,4
+983,43,N/A,1319,N/A,N/A,1,Bogotá,2019-01-20,4
+984,75,N/A,2243,Universitario,Casado,4,Bogotá,2019-09-22,1
+985,46,Femenino,1265,N/A,Viudo,4,Bogotá,2018-07-24,4
+986,54,Femenino,312,N/A,N/A,5,Bogotá,2022-10-16,4
+987,35,Masculino,1772,N/A,Casado,5,Cali,2019-07-22,2
+988,59,Masculino,1310,Universitario,N/A,4,Medellín,2020-09-08,4
+989,58,Femenino,1817,Primaria,Casado,2,Medellín,2020-03-15,3
+990,55,Femenino,1265,Universitario,Casado,2,Barranquilla,2022-09-07,1
+991,51,N/A,2500,N/A,N/A,4,N/A,2020-05-31,1
+992,34,N/A,686,Universitario,Casado,4,Bogotá,2023-07-29,3
+993,54,N/A,1927,Maestría,N/A,4,Medellín,2020-08-31,3
+994,42,No especifica,1651,N/A,Viudo,4,Medellín,2019-10-02,1
+995,44,Femenino,931,Maestría,Casado,5,N/A,2021-12-25,4
+996,74,Masculino,2122,Universitario,Casado,4,N/A,2018-11-21,2
+997,48,Femenino,1871,Secundaria,N/A,0,N/A,2019-03-18,4
+998,23,N/A,1670,Secundaria,Viudo,4,Bogotá,2020-03-14,1
+999,57,Femenino,3127,Universitario,N/A,0,N/A,2018-08-14,2
+1000,29,Femenino,2677,N/A,N/A,3,Medellín,2020-12-23,1
